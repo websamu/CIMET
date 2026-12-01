@@ -278,6 +278,22 @@
                     </div>
                 </div>
 
+                <!-- Casa Matapalo -->
+                <div onclick="openFolder('matapalo')" class="folder-card relative bg-white p-6 rounded-2xl shadow-md hover:shadow-2xl border border-gray-200 cursor-pointer transition-all duration-300 group">
+                    <span class="absolute top-4 right-4 bg-green-100 text-green-800 text-xs font-bold px-3 py-1 rounded-full border border-green-200 flex items-center gap-1.5">
+                        <span class="w-2 h-2 rounded-full bg-green-500"></span> Finalizada
+                    </span>
+                    <div class="w-16 h-16 bg-blue-50 text-cimetBlue rounded-2xl flex items-center justify-center text-3xl transition-transform duration-300 folder-icon mb-4">
+                        <i class="fa-solid fa-folder-closed group-hover:hidden"></i>
+                        <i class="fa-solid fa-folder-open hidden group-hover:block"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-900 group-hover:text-cimetBlue transition-colors mb-1">Casa Matapalo</h3>
+                    <p class="text-gray-500 text-xs sm:text-sm">Proyecto habitacional completado.</p>
+                    <div class="mt-6 flex items-center text-sm font-semibold text-cimetBlue gap-1 group-hover:translate-x-1 transition-transform">
+                        Ver fotos <i class="fa-solid fa-arrow-right text-xs"></i>
+                    </div>
+                </div>
+
             </div>
 
             <!-- Folder Content Container (Hidden by default) -->
@@ -558,6 +574,20 @@
                 'Casa Golfito/Unknown-2.jpeg',
                 'Casa Golfito/Unknown-3.jpeg',
                 'Casa Golfito/Unknown.jpeg'
+            ]
+        },
+        'matapalo': {
+            name: 'Casa Matapalo',
+            status: 'Finalizada',
+            statusClass: 'bg-green-100 text-green-800 border-green-200',
+            dotClass: 'bg-green-500',
+            photos: [
+                'Casa Matapalo/Unknown-1.jpeg',
+                'Casa Matapalo/Unknown-2.jpeg',
+                'Casa Matapalo/Unknown-3.jpeg',
+                'Casa Matapalo/Unknown-4.jpeg',
+                'Casa Matapalo/Unknown-5.jpeg',
+                'Casa Matapalo/Unknown-6.jpeg'
             ]
         }
     });
