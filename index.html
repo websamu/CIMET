@@ -72,12 +72,17 @@
     </header>
 
     <!-- Hero Section (Inicio) -->
-    <section id="inicio" class="relative pt-28 pb-20 md:pt-36 md:h-[90vh] min-h-[600px] flex items-center bg-gradient-to-br from-gray-900 via-gray-800 to-cimetDark text-white overflow-hidden">
-        <div class="absolute inset-0 opacity-25 mix-blend-overlay bg-cover bg-center" style="background-image: url('https://images.unsplash.com/photo-1541888946425-d0fbb18f06f7?auto=format&fit=crop&q=80&w=1920');"></div>
+    <section id="inicio" class="relative pt-28 pb-16 md:pt-36 md:min-h-[90vh] min-h-[600px] flex items-center bg-gradient-to-br from-gray-900 via-gray-800 to-cimetDark text-white overflow-hidden">
+        <!-- Foto de proyecto: fondo completo en móvil, panel dividido a la derecha en escritorio -->
+        <div class="absolute inset-0 lg:left-[38%]">
+            <img src="hero-casa.jpg" alt="Proyecto residencial construido por CIMET" class="w-full h-full object-cover">
+        </div>
+        <div class="absolute inset-0 bg-cimetDark/80 lg:bg-gradient-to-r lg:from-cimetDark lg:via-cimetDark/85 lg:to-cimetDark/10"></div>
         <div class="absolute inset-0 bg-gradient-to-t from-cimetDark via-transparent to-transparent"></div>
+        <div class="hidden lg:block absolute top-[-40%] right-[20%] w-20 h-[180%] bg-gradient-to-b from-transparent via-cimetBlue/30 to-transparent -rotate-[18deg] blur-sm pointer-events-none"></div>
 
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 w-full">
-            <div class="max-w-3xl">
+            <div class="max-w-2xl">
                 <div class="inline-flex items-center gap-2 bg-cimetBlue/20 border border-cimetBlue/40 text-blue-300 px-3.5 py-1.5 rounded-full text-xs font-semibold uppercase tracking-wider mb-6">
                     <i class="fa-solid fa-helmet-safety"></i> Ingeniería y Construcción Profesional
                 </div>
@@ -87,13 +92,35 @@
                 <p class="text-lg sm:text-xl text-gray-300 mb-8 leading-relaxed font-light">
                     En <strong class="text-white font-semibold">CIMET</strong> nos especializamos en hacer realidad proyectos arquitectónicos sólidos, funcionales y con acabados de excelencia.
                 </p>
-                <div class="flex flex-col sm:flex-row gap-4">
+                <div class="flex flex-col sm:flex-row gap-4 mb-10">
                     <a href="#catalogo" class="inline-flex justify-center items-center gap-2 bg-cimetBlue hover:bg-blue-600 text-white font-semibold px-8 py-4 rounded-xl shadow-xl shadow-blue-600/30 transition-all transform hover:-translate-y-1">
-                        <i class="fa-solid fa-folder-open"></i> Ver Catálogo de Casas
+                        <i class="fa-solid fa-folder-open"></i> Ver Catálogo de Casas <i class="fa-solid fa-chevron-right text-xs opacity-60"></i>
                     </a>
                     <a href="https://wa.me/50621014896?text=Hola%20CIMET,%20me%20gustaría%20hablar%20con%20un%20ingeniero" target="_blank" rel="noopener noreferrer" class="inline-flex justify-center items-center gap-2 bg-white/10 hover:bg-white/20 text-white font-semibold px-8 py-4 rounded-xl backdrop-blur-sm border border-white/20 transition-all">
-                        <i class="fa-brands fa-whatsapp text-xl text-green-400"></i> Hablar con un Ingeniero
+                        <i class="fa-brands fa-whatsapp text-xl text-green-400"></i> Hablar con un Ingeniero <i class="fa-solid fa-chevron-right text-xs opacity-60"></i>
                     </a>
+                </div>
+                <div class="flex flex-wrap items-center gap-x-8 gap-y-5 pt-7 border-t border-white/10">
+                    <div class="flex items-center gap-3">
+                        <div class="w-10 h-10 rounded-full border border-white/20 flex items-center justify-center text-blue-300 shrink-0">
+                            <i class="fa-solid fa-house text-sm"></i>
+                        </div>
+                        <span class="text-sm font-medium text-gray-200 leading-tight">Diseños<br>Modernos</span>
+                    </div>
+                    <div class="hidden sm:block w-px h-9 bg-white/10"></div>
+                    <div class="flex items-center gap-3">
+                        <div class="w-10 h-10 rounded-full border border-white/20 flex items-center justify-center text-blue-300 shrink-0">
+                            <i class="fa-solid fa-shield-halved text-sm"></i>
+                        </div>
+                        <span class="text-sm font-medium text-gray-200 leading-tight">Calidad<br>Garantizada</span>
+                    </div>
+                    <div class="hidden sm:block w-px h-9 bg-white/10"></div>
+                    <div class="flex items-center gap-3">
+                        <div class="w-10 h-10 rounded-full border border-white/20 flex items-center justify-center text-blue-300 shrink-0">
+                            <i class="fa-solid fa-handshake text-sm"></i>
+                        </div>
+                        <span class="text-sm font-medium text-gray-200 leading-tight">Acompañamiento<br>Profesional</span>
+                    </div>
                 </div>
             </div>
         </div>
